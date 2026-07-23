@@ -14,7 +14,7 @@ my-island/                  # local folder name (GitHub repo: joboyx/my-island-p
 │   ├── Notch*.swift        # notch panel / shape / window (foundation)
 │   ├── Snorlax*.swift      # pet state + character UI
 │   ├── NotchContentView.swift
-│   ├── Info.plist
+│   ├── Info.plist          # CFBundleName My Island Pet / id com.joboy.myislandpet
 │   └── Resources/          # mood sprites (PNG)
 ├── dist/                   # generated .app (gitignored)
 └── .build/                 # SPM build (gitignored)

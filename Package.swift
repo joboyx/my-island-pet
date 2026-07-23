@@ -2,12 +2,12 @@
 import PackageDescription
 
 let package = Package(
-    name: "MyIsland",
+    name: "MyIslandPet",
     platforms: [.macOS(.v13)],
     targets: [
         .executableTarget(
-            name: "MyIsland",
-            path: "MyIsland",
+            name: "MyIslandPet",
+            path: "MyIslandPet",
             exclude: ["Info.plist"],
             resources: [
                 .copy("Resources")

@@ -1,7 +1,7 @@
 import SwiftUI
 
 @main
-struct MyIslandApp: App {
+struct MyIslandPetApp: App {
     @NSApplicationDelegateAdaptor(IslandAppDelegate.self) var appDelegate
 
     var body: some Scene {

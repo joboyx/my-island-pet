@@ -5,13 +5,13 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>en</string>
 	<key>CFBundleExecutable</key>
-	<string>MyIsland</string>
+	<string>MyIslandPet</string>
 	<key>CFBundleIdentifier</key>
-	<string>com.joboy.myisland</string>
+	<string>com.joboy.myislandpet</string>
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
-	<string>My Island</string>
+	<string>My Island Pet</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
