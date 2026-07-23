@@ -33,7 +33,7 @@ final class SnorlaxPet: ObservableObject {
     @Published var score = 0
     @Published var gameSecondsLeft = 0
     @Published var totalFed = 0
-    @Published var highScore = UserDefaults.standard.integer(forKey: "myisland.highScore")
+    @Published var highScore = UserDefaults.standard.integer(forKey: "myislandpet.highScore")
 
     private var tick: AnyCancellable?
     private var gameTick: AnyCancellable?
@@ -196,7 +196,7 @@ final class SnorlaxPet: ObservableObject {
         snacks = []
         if score > highScore {
             highScore = score
-            UserDefaults.standard.set(highScore, forKey: "myisland.highScore")
+            UserDefaults.standard.set(highScore, forKey: "myislandpet.highScore")
             line = "New high score: \(score)! Legend."
         } else if score == 0 {
             line = "Zero snacks. Bold strategy."
