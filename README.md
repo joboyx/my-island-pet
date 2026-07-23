@@ -1,6 +1,8 @@
-# My Island
+# My Island Pet
 
-A Snorlax pet that lives in your MacBook **notch / Dynamic Island** bar.
+macOS notch pet — a Snorlax buddy that lives in your MacBook **notch / Dynamic Island** bar.
+
+Repo: [joboyx/my-island-pet](https://github.com/joboyx/my-island-pet) · default branch `develop`
 
 Hover the camera notch → island expands → feed, pet, nap, or play **Snack Catch**.
 
@@ -8,7 +10,7 @@ Hover the camera notch → island expands → feed, pet, nap, or play **Snack Ca
 
 ```bash
 ./build-app.sh
-open "dist/My Island.app"
+open "dist/My Island Pet.app"
 ```
 
 Menu bar: moon icon → Show / Hide / Quit.
@@ -26,3 +28,5 @@ Menu bar: moon icon → Show / Hide / Quit.
 - Agent app (`LSUIElement`) — no Dock icon
 - Fan-made chibi character (not official Pokémon art)
 - Notch window foundation inspired by [notch-kit](https://github.com/aishwaryaashok14/notch-kit)
+
+See [AGENTS.md](./AGENTS.md) for contributor / agent guidelines.

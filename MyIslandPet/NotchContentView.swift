@@ -258,7 +258,7 @@ struct NotchContentView: View {
                 .font(.system(size: 9, weight: .medium, design: .rounded))
                 .foregroundColor(.white.opacity(0.3))
             Spacer()
-            Text("hover island · demo for builders")
+            Text("hover island · my-island-pet")
                 .font(.system(size: 9, weight: .medium, design: .rounded))
                 .foregroundColor(.white.opacity(0.22))
         }
