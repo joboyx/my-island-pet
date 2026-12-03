@@ -40,12 +40,12 @@ Requirements: macOS 13 or newer, Swift 5.9 or newer (the Command Line Tools are 
 open "dist/My Island Pet.app"
 ```
 
-`./build-app.sh` runs `swift build -c release` and puts the app with its sprites in `dist/`. On the first open, if Gatekeeper blocks the app, right-click it and choose **Open**.
+`./build-app.sh` runs `swift build -c release` and puts the app with its sprites in `dist/`. If macOS blocks the app on first open (for example, after you copy it to another Mac), go to System Settings > Privacy & Security and click **Open Anyway**. On macOS 13 and 14 you can also right-click the app and choose **Open**.
 
 ## How to play
 
 1. Hover the top-center island.
-2. Click **Feed** or **Pet**: the belly bounces and the mood changes.
+2. Click **Feed** or **Pet**: the belly bounces and the Hunger, Joy and Sleep bars move. The mood changes when a need crosses a threshold.
 3. Click **Play** and tap the falling berries for 12 seconds.
 4. Use the moon icon in the menu bar for **Show Pet**, **Hide Pet** and **Quit**.
 
