@@ -1,9 +1,9 @@
 import AppKit
 import SwiftUI
 
-/// Classic Snorlax-look fan sprite (cream face+belly, pointed ears, fangs).
+/// Pet sprite (cream face+belly, pointed ears, fangs).
 /// Prefers bundled AI PNGs when present; falls back to hand-drawn Canvas art.
-struct SnorlaxView: View {
+struct PetView: View {
     let mood: PetMood
     let snorePhase: Double
     let bellyScale: CGFloat
@@ -29,7 +29,7 @@ struct SnorlaxView: View {
                             .interpolation(.high)
                             .aspectRatio(contentMode: .fit)
                     } else {
-                        DrawnSnorlax(mood: mood, t: t)
+                        DrawnPet(mood: mood, t: t)
                     }
                 }
                 .scaleEffect(x: bellyScale * breathe, y: bellyScale * breathe, anchor: .bottom)
@@ -49,11 +49,11 @@ struct SnorlaxView: View {
         let name: String
         switch mood {
         case .hungry:
-            name = "snorlax-hungry"
+            name = "pet-hungry"
         case .happy, .playing, .stuffed:
-            name = "snorlax-happy"
+            name = "pet-happy"
         default:
-            name = "snorlax-sleep"
+            name = "pet-sleep"
         }
         if let url = Bundle.module.url(forResource: name, withExtension: "png"),
            let img = NSImage(contentsOf: url) {
@@ -84,8 +84,8 @@ struct SnorlaxView: View {
     }
 }
 
-/// Hand-drawn classic silhouette so it still reads as Snorlax without assets.
-struct DrawnSnorlax: View {
+/// Hand-drawn silhouette so the pet still shows without sprite assets.
+struct DrawnPet: View {
     let mood: PetMood
     let t: TimeInterval
 

@@ -19,8 +19,8 @@ struct FallingSnack: Identifiable {
     let speed: CGFloat
 }
 
-/// Snorlax virtual pet state for the notch island.
-final class SnorlaxPet: ObservableObject {
+/// Virtual pet state for the notch island.
+final class Pet: ObservableObject {
     @Published var hunger: Double = 55
     @Published var happiness: Double = 70
     @Published var sleepiness: Double = 85
@@ -104,7 +104,7 @@ final class SnorlaxPet: ObservableObject {
             bellyBounce = 1.08
         }
         line = [
-            "Purr… wait, Snorlax don’t purr.",
+            "Purr… wait, this pet doesn’t purr.",
             "Soft belly privilege.",
             "Okay that was nice.",
             "Don’t stop. Or do. I’ll nap either way.",
@@ -201,7 +201,7 @@ final class SnorlaxPet: ObservableObject {
         } else if score == 0 {
             line = "Zero snacks. Bold strategy."
         } else {
-            line = "Caught \(score). Snorlax approves."
+            line = "Caught \(score). Your pet approves."
         }
         totalFed += score
         refreshMood(announce: false)

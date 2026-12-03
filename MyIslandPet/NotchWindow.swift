@@ -20,12 +20,12 @@ class NotchTrackingView: NSView {
     override func mouseExited(with event: NSEvent) { onMouseExited?() }
 }
 
-/// Notch-hugging window: collapsed wings + expanded Snorlax tray.
+/// Notch-hugging window: collapsed wings + expanded pet tray.
 class NotchWindow: NSObject {
     private var panel: NotchPanel!
     private(set) var isExpanded = false
     var viewModel: NotchViewModel!
-    private let pet: SnorlaxPet
+    private let pet: Pet
 
     private(set) var notchWidth: CGFloat = 185
     private(set) var notchHeight: CGFloat = 32
@@ -35,7 +35,7 @@ class NotchWindow: NSObject {
     var expandedHeight: CGFloat = 300
     var wingExtension: CGFloat = 200
 
-    init(pet: SnorlaxPet) {
+    init(pet: Pet) {
         self.pet = pet
         super.init()
 
