@@ -1,6 +1,6 @@
 # Repository Guidelines
 
-Personal macOS notch pet app (**my-island-pet**). A SwiftUI + AppKit floating island that hugs the MacBook camera notch and hosts a Snorlax-style virtual pet.
+Personal macOS notch pet app (**my-island-pet**). A SwiftUI + AppKit floating island that hugs the MacBook camera notch and hosts a virtual pet.
 
 ## Project Structure & Module Organization
 
@@ -12,7 +12,7 @@ my-island/                  # local folder name (GitHub repo: joboyx/my-island-p
 │   ├── MyIslandPetApp.swift
 │   ├── IslandAppDelegate.swift
 │   ├── Notch*.swift        # notch panel / shape / window (foundation)
-│   ├── Snorlax*.swift      # pet state + character UI
+│   ├── Pet*.swift          # pet state + character UI
 │   ├── NotchContentView.swift
 │   ├── Info.plist          # CFBundleName My Island Pet / id com.joboy.myislandpet
 │   └── Resources/          # mood sprites (PNG)
@@ -22,9 +22,9 @@ my-island/                  # local folder name (GitHub repo: joboyx/my-island-p
 
 Common change paths:
 
-- Pet behavior / mini-game → `MyIslandPet/SnorlaxPet.swift`
+- Pet behavior / mini-game → `MyIslandPet/Pet.swift`
 - Collapsed/expanded island UI → `MyIslandPet/NotchContentView.swift`
-- Character rendering / sprites → `MyIslandPet/SnorlaxView.swift` + `Resources/`
+- Character rendering / sprites → `MyIslandPet/PetView.swift` + `Resources/`
 - Notch hover expand/collapse → `MyIslandPet/NotchWindow.swift`
 
 ## Build, Test, and Development Commands
@@ -51,7 +51,7 @@ There is no automated test suite yet. Pre-push check for this repo = successful 
 - SwiftUI for UI; AppKit `NSPanel` for the non-activating notch overlay
 - Keep collapsed wings minimal; expanded tray is the main interaction surface
 - Background of the island shape stays black so it merges with the hardware notch
-- Fan-made sprites only (do not drop official Pokémon assets into `Resources/`)
+- Original sprites only (do not drop official franchise character assets into `Resources/`)
 
 ## Commit & Pull Request Guidelines
 

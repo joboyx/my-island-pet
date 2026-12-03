@@ -1,9 +1,9 @@
 import SwiftUI
 
-/// Collapsed notch wings + expanded Snorlax pet tray.
+/// Collapsed notch wings + expanded pet tray.
 struct NotchContentView: View {
     @ObservedObject var viewModel: NotchViewModel
-    @ObservedObject var pet: SnorlaxPet
+    @ObservedObject var pet: Pet
 
     private var topRadius: CGFloat { viewModel.isExpanded ? 19 : 6 }
     private var bottomRadius: CGFloat { viewModel.isExpanded ? 24 : 14 }
@@ -52,7 +52,7 @@ struct NotchContentView: View {
     var collapsedContent: some View {
         HStack(spacing: 0) {
             HStack(spacing: 5) {
-                SnorlaxView(
+                PetView(
                     mood: pet.mood,
                     snorePhase: pet.snorePhase,
                     bellyScale: 1,
@@ -62,7 +62,7 @@ struct NotchContentView: View {
                 .frame(width: 28, height: 22)
                 .clipped()
 
-                Text("Snorlax")
+                Text("Pet")
                     .font(.system(size: 9, weight: .bold, design: .rounded))
                     .foregroundColor(.white.opacity(0.72))
             }
@@ -105,7 +105,7 @@ struct NotchContentView: View {
             VStack(spacing: 8) {
                 HStack(alignment: .top, spacing: 14) {
                     VStack(spacing: 6) {
-                        SnorlaxView(
+                        PetView(
                             mood: pet.mood,
                             snorePhase: pet.snorePhase,
                             bellyScale: pet.bellyBounce

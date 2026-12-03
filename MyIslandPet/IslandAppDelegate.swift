@@ -5,7 +5,7 @@ import SwiftUI
 final class IslandAppDelegate: NSObject, NSApplicationDelegate {
     var notchWindow: NotchWindow?
     var statusItem: NSStatusItem?
-    let pet = SnorlaxPet()
+    let pet = Pet()
 
     func applicationDidFinishLaunching(_ notification: Notification) {
         NSApp.setActivationPolicy(.accessory)
@@ -21,7 +21,7 @@ final class IslandAppDelegate: NSObject, NSApplicationDelegate {
         button.image?.isTemplate = true
 
         let menu = NSMenu()
-        let title = NSMenuItem(title: "My Island Pet · Snorlax", action: nil, keyEquivalent: "")
+        let title = NSMenuItem(title: "My Island Pet", action: nil, keyEquivalent: "")
         title.isEnabled = false
         menu.addItem(title)
         menu.addItem(NSMenuItem.separator())
