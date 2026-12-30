@@ -4,10 +4,10 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "$0")" && pwd)"
 cd "$ROOT"
 
-echo "Building My Island Pet..."
+echo "Building my-island-pet..."
 swift build -c release 2>&1
 
-APP_DIR="dist/My Island Pet.app/Contents"
+APP_DIR="dist/my-island-pet.app/Contents"
 rm -rf dist
 mkdir -p "$APP_DIR/MacOS"
 mkdir -p "$APP_DIR/Resources"
@@ -25,6 +25,6 @@ else
 fi
 
 echo ""
-echo "My Island Pet.app built successfully!"
-echo "Location: dist/My Island Pet.app"
-echo "To run:   open \"dist/My Island Pet.app\""
+echo "my-island-pet.app built successfully!"
+echo "Location: dist/my-island-pet.app"
+echo "To run:   open \"dist/my-island-pet.app\""

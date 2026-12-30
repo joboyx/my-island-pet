@@ -14,7 +14,7 @@ my-island/                  # local folder name (GitHub repo: joboyx/my-island-p
 │   ├── Notch*.swift        # notch panel / shape / window (foundation)
 │   ├── Pet*.swift          # pet state + character UI
 │   ├── NotchContentView.swift
-│   ├── Info.plist          # CFBundleName My Island Pet / id com.joboy.myislandpet
+│   ├── Info.plist          # CFBundleName my-island-pet / id com.joboy.myislandpet
 │   └── Resources/          # mood sprites (PNG)
 ├── dist/                   # generated .app (gitignored)
 └── .build/                 # SPM build (gitignored)
@@ -33,7 +33,7 @@ No npm/Xcode project — SwiftPM + script:
 
 ```bash
 ./build-app.sh
-open "dist/My Island Pet.app"
+open "dist/my-island-pet.app"
 ```
 
 Equivalent:

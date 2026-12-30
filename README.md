@@ -1,4 +1,4 @@
-<h1 align="center">My Island Pet</h1>
+<h1 align="center">my-island-pet</h1>
 
 <p align="center"><strong>A tiny pet that naps in your MacBook notch.</strong></p>
 
@@ -37,7 +37,7 @@ Requirements: macOS 13 or newer, Swift 5.9 or newer (the Command Line Tools are 
 
 ```bash
 ./build-app.sh
-open "dist/My Island Pet.app"
+open "dist/my-island-pet.app"
 ```
 
 `./build-app.sh` runs `swift build -c release` and puts the app with its sprites in `dist/`. If macOS blocks the app on first open (for example, after you copy it to another Mac), go to System Settings > Privacy & Security and click **Open Anyway**. On macOS 13 and 14 you can also right-click the app and choose **Open**.
